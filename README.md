@@ -20,7 +20,7 @@ cd ../q4-abstraction && php index.php
 ### Output
 
 ```
-Record: 22437080, Agyapong Kelvin Agyei
+Record: 22437080, Agyapong Kelvin Agyei 
 Average with no scores: 0
 
 -- Adding scores --
