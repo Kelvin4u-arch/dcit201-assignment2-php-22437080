@@ -2,7 +2,7 @@
 
 **Name:** Agyapong Kelvin Agyei
 **Student ID:** 22437080
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment2-php-22437080
+**Repository:** https://github.com/kelvin4u-arch/dcit201-assignment2-php-22437080
 
 ## How to run
 
@@ -163,4 +163,4 @@ Cannot instantiate abstract class ReportExporter
 
 ## Use of AI
 
-I used Claude (an AI tool by Anthropic). I gave it the assignment sheet, and it wrote the PHP code, the test programs and the draft of this README.
+I used Claude and Gemini for this assignment. Both AI tools helped me throughout the assignment by explaining errors, some terms and also helped me understand some concepts in php.
